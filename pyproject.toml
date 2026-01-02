@@ -1,0 +1,16 @@
+[project]
+name = "todo-app"
+version = "0.1.0"
+description = "A colorful console todo application with Rich library"
+authors = [
+    {name = "Developer", email = "developer@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "rich>=13.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"

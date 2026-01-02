@@ -1,55 +1,48 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A → 1.0.0
+Modified principles: N/A
+Added sections: N/A
+Removed sections: N/A
+Templates requiring updates: N/A
+Follow-up TODOs: None
+-->
+
+# The Evolution of Todo - Phase I: Todo In-Memory Python Console App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### No Manual Coding
+All source code must be generated exclusively by Qwen (or equivalent AI coding agent). Human developers may only write/edit specifications, plans, prompts, and review outputs.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Spec-Driven Development
+Specifications are the single source of truth. All changes must flow from updated specs through the Agentic Dev Stack workflow (spec → plan → tasks → implement).
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Transparency and Reproducibility
+Every iteration of specs, plans, prompts, and AI interactions must be preserved for review.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Clean Code First
+Prioritize readability, modularity, PEP 8 compliance, type hints, meaningful names, and robust error handling.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Minimalism
+Implement only the required features. No extras like persistence, priorities, due dates, or GUI unless specified in future phases.
 
-### [PRINCIPLE_6_NAME]
+### Tool Fidelity
+Use Spec-Kit Plus for spec management and versioning; use Qwen as the primary code generation agent.
 
+## Core Requirements
+The application must support exactly these 5 basic features: Add Task, View Tasks, Update Task, Delete Task, Mark as Complete/Incomplete. The app runs as an interactive console loop, accepting user commands until exit. It handles invalid inputs gracefully with clear error messages.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow (Agentic Dev Stack)
+1. Write/refine specification using Spec-Kit Plus templates.
+2. Generate technical plan from spec.
+3. Break plan into small, atomic tasks.
+4. Implement each task via Qwen prompts.
+5. Review, test manually, and iterate by updating specs if needed.
+6. Version all specs in /specs_history/ folder.
+7. Document Qwen usage and prompt iterations in QWEN.md.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All PRs/reviews must verify compliance; Complexity must be justified; Use QWEN.md for runtime development guidance
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-02
