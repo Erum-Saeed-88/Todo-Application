@@ -11,7 +11,7 @@ from rich.table import Table
 from rich.prompt import Prompt
 from rich import print
 from rich.panel import Panel
-from .todolist import TodoList
+from todo_app.todolist import TodoList
 
 
 class TodoApp:

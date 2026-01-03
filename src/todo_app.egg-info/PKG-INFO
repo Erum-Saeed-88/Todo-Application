@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: todo-app
+Version: 0.1.0
+Summary: A colorful console todo application with Rich library
+Author-email: Developer <developer@example.com>
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: rich>=13.0.0
